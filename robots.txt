@@ -1,2 +1,2 @@
 User-agent: *
-Disallow: /raad-team-x7k2q9.html
+Disallow: /raad-team-x7k2q9/

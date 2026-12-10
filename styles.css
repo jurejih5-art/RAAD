@@ -24,5 +24,6 @@
 .vipimg{display:block;width:100%;height:220px;object-fit:cover;margin:0 0 18px}
 
 .tilelink{display:inline-block;margin-top:8px;font-weight:700;font-size:13px;color:var(--navy);border-bottom:2px solid var(--gold)}
-.field textarea.msgbox{min-height:160px;resize:vertical;line-height:1.5;border:1px solid #c9cfd6;background:#fbfaf7}
+.field textarea.msgbox{min-height:160px;resize:none;line-height:1.5;border:1px solid #c9cfd6;background:#fbfaf7}
 .field textarea.msgbox:focus,.field input:focus,.field select:focus{outline:2px solid var(--gold);outline-offset:1px}
+.field textarea{resize:none}
