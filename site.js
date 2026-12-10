@@ -18,3 +18,9 @@ var io=new IntersectionObserver(function(es){
 },{threshold:0.15,rootMargin:'0px 0px -6% 0px'});
 els.forEach(function(el){io.observe(el)});
 })();
+
+(function(){var h=document.querySelector('header.nav'),b=document.querySelector('.menubtn');if(!h||!b)return;
+function set(o){h.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu')}
+b.addEventListener('click',function(){set(!h.classList.contains('open'))});
+h.querySelectorAll('.links a').forEach(function(a){a.addEventListener('click',function(){set(false)})});
+})();
