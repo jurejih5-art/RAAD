@@ -1,0 +1,28 @@
+
+:root{--navy:#07172b;--gold:#c8a45d;--cream:#f7f5f0;--ink:#172333;--muted:#6d7784;--line:#e6e1d7}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial, sans-serif;color:var(--ink);line-height:1.6}a{text-decoration:none;color:inherit}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}.top{background:var(--navy);color:#dce2e8;padding:9px;font-size:11px;letter-spacing:.15em;text-align:center}.nav{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:5}.navin{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:.16em;color:var(--navy);display:flex;align-items:center;gap:10px}.mark{border:1px solid var(--gold);color:var(--gold);width:38px;height:38px;display:grid;place-items:center;font:24px Georgia}.links{display:flex;gap:20px;font-size:13px;color:#58616c}.btn{display:inline-block;background:var(--gold);color:var(--navy);font-weight:bold;padding:13px 19px;border:0;cursor:pointer}.dark{background:var(--navy);color:white}.hero{padding:105px 0;background:linear-gradient(100deg,rgba(4,17,33,.96),rgba(4,17,33,.68)),url('https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=1800&q=85') center/cover;color:#fff}.eyebrow{color:var(--gold);letter-spacing:.2em;font-size:11px;font-weight:bold}.hero h1{font:500 clamp(42px,6vw,72px)/1.08 Georgia;max-width:740px;margin:18px 0}.hero p{max-width:570px;color:#d9e0e8;font-size:17px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.outline{border:1px solid var(--gold);color:#f0dba9;background:transparent}.trust{background:var(--cream);padding:23px 0;text-align:center;color:var(--navy);font:20px Georgia}.section{padding:76px 0}.soft{background:var(--cream)}h2{font:500 clamp(30px,4vw,46px)/1.15 Georgia;color:var(--navy);margin:10px 0 15px}.intro{color:var(--muted);max-width:680px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}.tile{background:#fff;border:1px solid var(--line);padding:25px;min-height:190px}.tile b{color:var(--gold);font:28px Georgia}.tile h3{font:22px Georgia;color:var(--navy);margin:8px 0}.tile p{color:var(--muted);font-size:14px}.split{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.photo{min-height:350px;background:url('https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=1100&q=80') center/cover}.price{background:var(--navy);color:#fff;padding:34px}.price h3{font:30px Georgia}.price p{color:#d4dce5}.booking{display:grid;grid-template-columns:.8fr 1.2fr;gap:30px}.bookinfo{background:var(--navy);color:white;padding:30px}.bookinfo p{color:#d5dce4}.form{border:1px solid var(--line);padding:28px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:grid;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:12px;font-weight:bold}.field input,.field select,.field textarea{padding:12px;border:1px solid #d8dde3;width:100%;font:inherit}.field textarea{min-height:90px}.status{display:none;padding:12px;margin:12px 0;background:#edf7f1;color:#176447;font-size:13px}.status.err{background:#fff0ee;color:#a33}.footer{background:#041222;color:#cbd3dc;padding:42px 0;font-size:13px}.footer a{color:#d9c28f}.footgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:25px}.muted{color:var(--muted);font-size:13px}
+@media(max-width:800px){.links{display:none}.grid{grid-template-columns:1fr 1fr}.split,.booking{grid-template-columns:1fr}.hero{padding:75px 0}.photo{min-height:260px}}
+@media(max-width:540px){.grid,.fields,.footgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.section{padding:55px 0}.form{padding:18px}.navin{height:65px}}
+
+.logo{height:46px;width:auto;display:block}
+.logobox{display:inline-block;background:#f7f5f0;border-radius:8px;padding:8px 12px}
+.logobox .logo{height:42px}
+.tile{overflow:hidden}
+.tile img.svc{display:block;width:calc(100% + 50px);height:170px;object-fit:cover;margin:-25px -25px 18px}
+@media(max-width:650px){.logo{height:36px}}
+
+/* Fade in / fade out text on scroll */
+.js .fx{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease;transition-delay:var(--d,0s)}
+.js .fx.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .fx{opacity:1;transform:none;transition:none}}
+
+.links a.on{color:var(--navy);border-bottom:2px solid var(--gold)}
+.mapbox{min-height:320px;border:1px solid var(--line)}.mapbox iframe{width:100%;height:100%;min-height:320px;border:0;display:block}
+
+.logo-dark{display:inline-block}.logo-dark .logo{height:54px}
+
+.vipimg{display:block;width:100%;height:220px;object-fit:cover;margin:0 0 18px}
+
+.tilelink{display:inline-block;margin-top:8px;font-weight:700;font-size:13px;color:var(--navy);border-bottom:2px solid var(--gold)}
+.field textarea.msgbox{min-height:160px;resize:vertical;line-height:1.5;border:1px solid #c9cfd6;background:#fbfaf7}
+.field textarea.msgbox:focus,.field input:focus,.field select:focus{outline:2px solid var(--gold);outline-offset:1px}
